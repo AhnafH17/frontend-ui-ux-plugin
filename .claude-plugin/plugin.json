@@ -1,0 +1,5 @@
+{
+  "name": "frontend-ui-ux",
+  "version": "0.1.0",
+  "description": "Frontend design workflow: an orchestrator skill, 2D, SVG and 3D builder agents, a bad-example guardian and a Playwright responsive QA agent, backed by reference files for brand tokens, spacing, motion and copy."
+}
