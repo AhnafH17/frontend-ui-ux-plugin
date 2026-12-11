@@ -51,7 +51,7 @@ The references use the newer "(1)" versions of the four audit and token files (w
 
 ## Git repo
 
-No repo is connected yet. Agents never run git push or any git remote command. The guardian saves new bad examples locally in `references/bad-examples.md` and reports them. When a repo is connected, replace this section with the remote name and push rules, and update the guardian agent to match.
+Repo: https://github.com/AhnafH17/frontend-ui-ux-plugin (public). Only the bad-example guardian pushes, and only `references/bad-examples.md`, through `scripts/push-bad-examples.sh`. The script uses the AhnafH17 login from the GitHub CLI for that one push and never switches the active account. It needs a git clone of this repo (use `claude --plugin-dir` on the clone) and `gh auth login` as AhnafH17. On an installed copy with no `.git`, the entry is saved locally and the guardian reports SKIPPED. Builders and QA never run git.
 
 ## Playwright requirement
 
