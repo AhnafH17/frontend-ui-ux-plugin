@@ -56,5 +56,5 @@ If the user says something is bad, ugly or wrong at any point, dispatch `bad-exa
 Visible copy goes through the humanizer skill. If the humanizer skill is not installed, apply the plain rules in `copy-and-writing-rules.md` directly, and tell the user it was not installed.
 
 ## Rules you always enforce
-- No git push or remote command. No repo is connected until the plugin README says so.
+- Builders and QA never run git. Only `bad-example-guardian` pushes, and only `references/bad-examples.md`, through its script.
 - Pass every builder the always-on rules from `INDEX.md`: no small important text, no dead space, scrolling never stops, not congested, works without animation and on mobile, human copy, platform workflow, distinctive design.
