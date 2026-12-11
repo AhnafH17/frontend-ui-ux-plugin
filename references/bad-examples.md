@@ -117,4 +117,3 @@ Every item comes from team feedback or from checking the live sites. Each entry 
 - **CPC graphic language** (illustrated figures, leaf masks): keep and reuse.
 - **Merch Express homepage:** overall considered good. Use its brand system, and push for more distinctive concepts on new pages.
 - External motion references: see `dark-sites-inspiration.md` and `vibrant-sites-inspiration.md`.
-<!-- push test -->
